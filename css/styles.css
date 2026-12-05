@@ -33,6 +33,11 @@
         max-width: 700px;
         margin: 0 auto;
     }
+    
+    .textAside{
+        max-width:700px;
+        margin:0 auto;
+    }
 }
 
 @media screen and(min-width:1024px) {
@@ -64,6 +69,8 @@
     height: 40%;
     border-radius: 0 !important;
 }
+
+
 
 body {
     font-family: Quintessential;
@@ -114,7 +121,7 @@ span {
 textarea {
     width: 80%;
     height: 90px;
-    float: right;
+    float: left;
     margin: 10px;
 }
 
@@ -132,7 +139,7 @@ h5 {
 }
 
 .textAside {
-    float: right;
+    float: left;
 }
 
 nav {
@@ -210,7 +217,7 @@ button {
 .button {
   display: inline-block;
   padding: 12px 24px;
-  background-color: #2563eb;
+  background-color:  #3cb88f;
   color: #ffffff;
   font-family: system-ui, sans-serif;
   font-size: 16px;
